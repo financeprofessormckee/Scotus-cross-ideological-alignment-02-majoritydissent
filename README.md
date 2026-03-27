@@ -111,8 +111,8 @@ This will:
 
 This repository is part of the SCOTUS Cross‑Ideological Alignment Series:
 
-- Part 1 — Baseline Alignment  
-- Part 2 — Majority vs. Dissent (this repo)  
+- [Part 1 — Baseline Alignment](https://github.com/financeprofessormckee/Scotus-cross-ideological-alignment-01-baseline)  
+- [Part 2 — Majority vs. Dissent (this repo)](https://github.com/financeprofessormckee/Scotus-cross-ideological-alignment-02-majoritydissent)  
 - Part 3 — Closely Divided Cases (forthcoming)
 
 ---
