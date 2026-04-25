@@ -1,7 +1,7 @@
 set more off
 
 * ------------------------------------------------------------
-* Conservative Justices – Majority vs Dissent
+* Liberal Justices – Majority vs Dissent
 * ------------------------------------------------------------
 
 use "data/conservative_pairs.dta", clear
