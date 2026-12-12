@@ -4,7 +4,7 @@ set more off
 * Liberal Justices – Majority vs Dissent
 * ------------------------------------------------------------
 
-use "data/conservative_pairs.dta", clear
+use "data/liberal_pairs.dta", clear
 
 * ------------------------------------------------------------
 * Construct sorted justice variable (ordered by gap, descending)
